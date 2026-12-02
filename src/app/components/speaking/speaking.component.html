@@ -1,0 +1,23 @@
+<section class="section speaking-section" id="speaking">
+  <div class="wrap">
+    <div class="section-heading">
+      <div><p class="eyebrow">SPEAKING & COMMUNITY</p><h2>Sharing what <span>I'm learning.</span></h2></div>
+      <p class="section-note">Technical talks, community contributions and mentoring are part of how I learn and give back.</p>
+    </div>
+    <div class="speaking-layout">
+      <div class="engagements">
+        @for (item of engagements; track item.title; let i = $index) {
+          <article class="engagement"><span class="engagement-index">0{{ i + 1 }}</span><div><p>{{ item.event }}</p><h3>{{ item.title }}</h3><span>{{ item.detail }}</span></div><b>↗</b></article>
+        }
+      </div>
+      <aside class="community-card">
+        <p class="eyebrow">COMMUNITY WORK</p>
+        <h3>Learning is better when it's shared.</h3>
+        <div><strong>EveOps</strong><span>Community Administrator · Events Manager · Mentor</span></div>
+        <div><strong>WIICA CloudHER</strong><span>Mentor · Cohort 1</span></div>
+        <div><strong>AWS Community Builder</strong><span>Serverless category</span></div>
+        <div><strong>AWS New Voices</strong><span>Program graduate · 2026</span></div>
+      </aside>
+    </div>
+  </div>
+</section>

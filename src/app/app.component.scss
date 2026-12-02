@@ -1,0 +1,4 @@
+.credibility{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-block:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.credibility div{display:flex;flex-direction:column;gap:.35rem}.credibility strong{font-size:1.1rem;color:var(--accent)}.credibility span{font-size:.78rem;color:var(--muted)}
+.footer{display:flex;justify-content:space-between;padding-block:2rem 3rem;color:var(--muted);font-size:.78rem}
+@media(max-width:700px){.credibility{grid-template-columns:repeat(2,1fr)}.footer{gap:.5rem;flex-direction:column}}

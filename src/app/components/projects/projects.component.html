@@ -1,0 +1,18 @@
+<section class="section wrap" id="work">
+  <div class="section-heading">
+    <div><p class="eyebrow">SELECTED WORK</p><h2>Things I've been <span>building.</span></h2></div>
+    <p class="section-note">Practical projects exploring cloud infrastructure, automation, serverless systems and AI.</p>
+  </div>
+  <div class="project-grid">
+    @for (project of projects; track project.number) {
+      <article class="project-card">
+        <div class="card-top"><span class="project-number">{{ project.number }} / 03</span><span class="project-type">{{ project.category }}</span></div>
+        <div class="project-art"><div class="art-lines"></div><span>{{ project.featured }}</span><b>↗</b></div>
+        <h3>{{ project.title }}</h3>
+        <p>{{ project.description }}</p>
+        <div class="tags">@for (item of project.stack; track item) { <span>{{ item }}</span> }</div>
+        <div class="card-links"><a [href]="project.github" target="_blank" rel="noopener">GitHub ↗</a>@if(project.article){<a [href]="project.article" target="_blank" rel="noopener">Read the story ↗</a>}</div>
+      </article>
+    }
+  </div>
+</section>

@@ -1,0 +1,16 @@
+<header class="nav-shell">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home" (click)="closeMenu()" aria-label="Belinda Ntinyari home">BN<span>.</span></a>
+    <button class="menu-toggle" type="button" (click)="menuOpen = !menuOpen" [attr.aria-expanded]="menuOpen" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+    <div class="nav-links" [class.open]="menuOpen">
+      <a href="#work" (click)="closeMenu()">Work</a>
+      <a href="#about" (click)="closeMenu()">About</a>
+      <a href="#training" (click)="closeMenu()">Training</a>
+      <a href="#speaking" (click)="closeMenu()">Speaking</a>
+      <a href="#contact" (click)="closeMenu()">Contact</a>
+      <button class="theme-toggle" type="button" (click)="toggleTheme()" aria-label="Toggle colour theme"><span class="theme-icon">◐</span></button>
+    </div>
+  </nav>
+</header>

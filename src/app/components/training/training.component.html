@@ -1,0 +1,22 @@
+<section class="section wrap" id="training">
+  <div class="section-heading">
+    <div><p class="eyebrow">CLOUD TRAINING</p><h2>Making cloud concepts <span>click.</span></h2></div>
+    <p class="section-note">I enjoy breaking down complex ideas into approachable explanations, practical demonstrations and learning experiences.</p>
+  </div>
+  <div class="training-intro">
+    <div class="training-symbol">▶</div>
+    <div><h3>Learn with me</h3><p>Recorded sessions, technical walkthroughs and beginner-friendly cloud education. More lessons will be added as the library grows.</p></div>
+  </div>
+  <div class="video-grid">
+    @for (video of videos; track video.title) {
+      <article class="video-card">
+        <a class="video-thumb" [href]="video.url" target="_blank" rel="noopener" [attr.aria-label]="'Watch ' + video.title">
+          <span class="play">▶</span><span class="video-kind">{{ video.kind }}</span>
+        </a>
+        <p class="video-event">{{ video.event }}</p><h3>{{ video.title }}</h3><p class="video-description">{{ video.description }}</p>
+        <a class="watch-link" [href]="video.url" target="_blank" rel="noopener">Watch session ↗</a>
+      </article>
+    }
+  </div>
+  <div class="topics"><span>AREAS I TEACH</span><div><b>AWS Fundamentals</b><b>Cloud Networking</b><b>Compute & Storage</b><b>Serverless</b><b>Infrastructure as Code</b><b>Cloud Architecture</b></div></div>
+</section>
